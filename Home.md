@@ -1,3 +1,3 @@
-Welcome to the Watchdog wiki!
+Welcome to the Watchdog Wiki!
 
-This describes how to install the Watchdog 
+This describes how to install the Watchdog for Ubuntu 
