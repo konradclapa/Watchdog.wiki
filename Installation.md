@@ -7,7 +7,7 @@
 
 ## 2 Installation
 
-2.1 Login to your Ubuntu machine via SSH
+**2.1 Login to your Ubuntu machine via SSH**
 
 2.2 install python modules if not present
 
