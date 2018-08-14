@@ -19,10 +19,10 @@
 sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
 
 **2.4 Install Unzip if not already present**
-sudo apt-get install unzip
+`sudo apt-get install unzip`
 
 **2.5 Unzip the Watchdog**
-sudo unzip master.zip
+`sudo unzip master.zip`
 
 **2.5 Browse to watchdog dir**
 `cd Watchdog-master/`
