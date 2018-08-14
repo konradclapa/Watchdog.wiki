@@ -1,30 +1,30 @@
-####  1 Prerequisites:
+## 1 Prerequisites:
 
 -Ubuntu Linux machine
 -Python 2.7 or higher installed
 -Service to be monitored is installed
 -Internet connection available on the machine
 
-# 2 Installation
+## 2 Installation
 
-## 2.1 Login to your Ubuntu machine via SSH
+### 2.1 Login to your Ubuntu machine via SSH
 
-## 2.2 install python modules if not present
+### 2.2 install python modules if not present
 
 >sudo apt-get install python-pip
 >sudo pip install configparser
 >sudo pip install python-daemon
 
-## 2.3 Download the Watchdog
+### 2.3 Download the Watchdog
 >sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
 
-## 2.4 Install Unzip if not already present
+### 2.4 Install Unzip if not already present
 >sudo apt-get install unzip
 
-## 2.5 Unzip the Watchdog
+### 2.5 Unzip the Watchdog
 >sudo unzip master.zip
 
-## 2.5 Browse to watchdog dir 
+### 2.5 Browse to watchdog dir 
 >cd Watchdog-master/
 
 ## 2.6 Edit the watchdog config 
@@ -45,5 +45,5 @@ mail_password=P@$$word                   ; mail password
 to=konradclapa@gmail.com                 ; notifications receiver
 subject=Watchdog Alert                   ; notification mail subject
 
-## 2.7 Set the script to start at machine reboot
+### 2.7 Set the script to start at machine reboot
 >sudo nano rc.local file 
