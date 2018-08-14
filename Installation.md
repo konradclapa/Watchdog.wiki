@@ -1,0 +1,49 @@
+# 1 Prerequisites:
+
+-Ubuntu Linux machine
+-Python 2.7 or higher installed
+-Service to be monitored is installed
+-Internet connection available on the machine
+
+# 2 Installation
+
+## 2.1 Login to your Ubuntu machine via SSH
+
+## 2.2 install python modules if not present
+
+>sudo apt-get install python-pip
+>sudo pip install configparser
+>sudo pip install python-daemon
+
+## 2.3 Download the Watchdog
+>sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
+
+## 2.4 Install Unzip if not already present
+>sudo apt-get install unzip
+
+## 2.5 Unzip the Watchdog
+>sudo unzip master.zip
+
+## 2.5 Browse to watchdog dir 
+>cd Watchdog-master/
+
+## 2.6 Edit the watchdog config 
+>sudo nano config.ini
+
+[daemonization]
+run_as_daemon=yes                        ;[yes|no] keep to yes to run as a daemon
+[logging]
+logPath =/opt/enventlog.log               ; logging path e.g /opt/enventlog.log
+[watchdog]
+probing:5                                ; how often to probe service status in seconds
+time:4                                   ; how much time to wait between start attempts in seconds
+retry:5                                  ; how many times to retry starting the service
+service=apache2                          ; service name
+[notification]
+mail_user=test@gmail.com                 ; mail account to send notifications from
+mail_password=P@$$word                   ; mail password
+to=konradclapa@gmail.com                 ; notifications receiver
+subject=Watchdog Alert                   ; notification mail subject
+
+## 2.7 Set the script to start at machine reboot
+>sudo nano rc.local file 
