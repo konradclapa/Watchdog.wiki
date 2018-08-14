@@ -16,7 +16,7 @@
 `sudo pip install python-daemon`<br />
 
 **2.3 Download the Watchdog**  <br />
-sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
+`sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip`
 
 **2.4 Install Unzip if not already present**  <br />
 `sudo apt-get install unzip`
