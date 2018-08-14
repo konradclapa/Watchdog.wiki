@@ -66,7 +66,7 @@ Remember to keep `exit 0` in the end of the file <br />
 
 
 ## 3 Test functionality
-**3.1 Reboot the server and chech if watchdog is running**
+**3.1 Reboot the server and chech if watchdog is running** <br />
 `ps ax | grep watchdog.py`
 
 **3.2 Kill the service you monitor e.g apache2**  <br />
