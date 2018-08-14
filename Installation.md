@@ -11,9 +11,9 @@
 
 ### 2.2 install python modules if not present
 
->sudo apt-get install python-pip
->sudo pip install configparser
->sudo pip install python-daemon
+`>sudo apt-get install python-pip`
+`>sudo pip install configparser`
+`>sudo pip install python-daemon`
 
 ### 2.3 Download the Watchdog
 >sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
