@@ -56,3 +56,9 @@ to contain the bellow line to run the Watchdog at startup: <br />
 `exit 0` <br />
 
 Remember to keep `exit 0` in the end of the file <br />
+
+## 3 Test functionality
+### 3.1 Reboot the server and chech if watchdog is running
+`ps ax | grep opt`
+
+
