@@ -61,7 +61,7 @@ Remember to keep `exit 0` in the end of the file <br />
 **3.1 Reboot the server and chech if watchdog is running**
 `ps ax | grep watchdog.py`
 
-**3.2 Kill the service you monitor e.g apache2 **
+**3.2 Kill the service you monitor e.g apache2**  <br />
 `sudo killall -9 apache2`
 
 **3.3 Perfomr checks**  <br />
