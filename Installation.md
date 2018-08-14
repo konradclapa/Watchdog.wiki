@@ -30,7 +30,7 @@
 ## 2.6 Edit the watchdog config 
 >sudo nano config.ini
 
-'[daemonization]'
+`[daemonization]`
 `run_as_daemon=yes                        ;[yes|no] keep to yes to run as a daemon`
 `[logging]`
 `logPath =/opt/enventlog.log               ; logging path e.g /opt/enventlog.log`
