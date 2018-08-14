@@ -11,24 +11,24 @@
 
 ### 2.2 install python modules if not present
 
-`>sudo apt-get install python-pip`<br />
-`>sudo pip install configparser`<br />
-`>sudo pip install python-daemon`<br />
+`sudo apt-get install python-pip`<br />
+`sudo pip install configparser`<br />
+`sudo pip install python-daemon`<br />
 
 ### 2.3 Download the Watchdog
->sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
+sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
 
 ### 2.4 Install Unzip if not already present
->sudo apt-get install unzip
+sudo apt-get install unzip
 
 ### 2.5 Unzip the Watchdog
->sudo unzip master.zip
+sudo unzip master.zip
 
 ### 2.5 Browse to watchdog dir 
 >cd Watchdog-master/
 
 ## 2.6 Edit the watchdog config 
->sudo nano config.ini
+sudo nano config.ini
 
 `[daemonization]`<br />
 `run_as_daemon=yes                        ;[yes|no] keep to yes to run as a daemon` <br />
@@ -47,8 +47,8 @@
 
 ### 2.7 Set the script to start at machine reboot
 Edit the rc.local file to contain the bellow line to run the Watchdog at startup.
-Remember to keep `exit 0` in the end of the file
-`>sudo nano /etc/rc.local `<br />
+Remember to keep `exit 0` in the end of the file <br />
+`sudo nano /etc/rc.local `<br />
 
 `sudo python /opt/Watchdog-master/watchdog.py` <br />
  
