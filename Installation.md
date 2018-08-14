@@ -7,24 +7,24 @@
 
 ## 2 Installation
 
-### 2.1 Login to your Ubuntu machine via SSH
+2.1 Login to your Ubuntu machine via SSH
 
-### 2.2 install python modules if not present
+2.2 install python modules if not present
 
 `sudo apt-get install python-pip`<br />
 `sudo pip install configparser`<br />
 `sudo pip install python-daemon`<br />
 
-### 2.3 Download the Watchdog
+2.3 Download the Watchdog
 sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
 
-### 2.4 Install Unzip if not already present
+2.4 Install Unzip if not already present
 sudo apt-get install unzip
 
-### 2.5 Unzip the Watchdog
+2.5 Unzip the Watchdog
 sudo unzip master.zip
 
-### 2.5 Browse to watchdog dir 
+2.5 Browse to watchdog dir 
 >cd Watchdog-master/
 
 ### 2.6 Edit the watchdog config 
@@ -45,7 +45,7 @@ sudo nano config.ini
 `to=konradclapa@gmail.com                 ; notifications receiver`<br />
 `subject=Watchdog Alert                   ; notification mail subject`<br />
 
-### 2.7 Set the script to start at machine reboot
+2.7 Set the script to start at machine reboot
 Edit the rc.local file <br />
 
 `sudo nano /etc/rc.local `<br />
@@ -58,17 +58,17 @@ to contain the bellow line to run the Watchdog at startup: <br />
 Remember to keep `exit 0` in the end of the file <br />
 
 ## 3 Test functionality
-### 3.1 Reboot the server and chech if watchdog is running
+3.1 Reboot the server and chech if watchdog is running
 `ps ax | grep watchdog.py`
 
-### 3.2 Kill the service you monitor e.g apache2 
+3.2 Kill the service you monitor e.g apache2 
 `sudo killall -9 apache2`
 
-### 3.3 Check that service is running
+3.3 Check that service is running
 
 `service apache2 status`
 
-### 3.4 Check that mail notification has been received
-### 3.5 Check that log has been updated
+3.4 Check that mail notification has been received
+3.5 Check that log has been updated
 
 
