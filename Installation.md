@@ -30,11 +30,11 @@
 ## 2.6 Edit the watchdog config 
 >sudo nano config.ini
 
-`[daemonization]`
-`run_as_daemon=yes                        ;[yes|no] keep to yes to run as a daemon`
-`[logging]`
-`logPath =/opt/enventlog.log               ; logging path e.g /opt/enventlog.log`
-`[watchdog]`
+`[daemonization]`<br />
+`run_as_daemon=yes                        ;[yes|no] keep to yes to run as a daemon` <br />
+`[logging]`<br />
+`logPath =/opt/enventlog.log               ; logging path e.g /opt/enventlog.log`<br />
+`[watchdog]`<br />
 `probing:5                                ; how often to probe service status in seconds`
 `time:4                                   ; how much time to wait between start attempts in seconds`
 `retry:5                                  ; how many times to retry starting the service`
