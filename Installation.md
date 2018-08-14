@@ -15,13 +15,13 @@
 `sudo pip install configparser`<br />
 `sudo pip install python-daemon`<br />
 
-**2.3 Download the Watchdog**
+**2.3 Download the Watchdog**  <br />
 sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
 
-**2.4 Install Unzip if not already present**
+**2.4 Install Unzip if not already present**  <br />
 `sudo apt-get install unzip`
 
-**2.5 Unzip the Watchdog**
+**2.5 Unzip the Watchdog**  <br />
 `sudo unzip master.zip`
 
 **2.5 Browse to watchdog dir**
@@ -45,7 +45,7 @@ sudo wget https://github.com/konradclapa/Watchdog/archive/master.zip
 `to=konradclapa@gmail.com                 ; notifications receiver`<br />
 `subject=Watchdog Alert                   ; notification mail subject`<br />
 
-**2.7 Set the script to start at machine reboot**
+**2.7 Set the script to start at machine reboot**  <br />
 Edit the rc.local file <br />
 
 `sudo nano /etc/rc.local `<br />
