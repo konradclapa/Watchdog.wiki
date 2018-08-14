@@ -31,19 +31,19 @@
 >sudo nano config.ini
 
 [daemonization]
-run_as_daemon=yes                        ;[yes|no] keep to yes to run as a daemon
-[logging]
-logPath =/opt/enventlog.log               ; logging path e.g /opt/enventlog.log
-[watchdog]
-probing:5                                ; how often to probe service status in seconds
-time:4                                   ; how much time to wait between start attempts in seconds
-retry:5                                  ; how many times to retry starting the service
-service=apache2                          ; service name
-[notification]
-mail_user=test@gmail.com                 ; mail account to send notifications from
-mail_password=P@$$word                   ; mail password
-to=konradclapa@gmail.com                 ; notifications receiver
-subject=Watchdog Alert                   ; notification mail subject
+run_as_daemon=yes                        ;[yes|no] keep to yes to run as a daemon <br />
+[logging] <br />
+logPath =/opt/enventlog.log               ; logging path e.g /opt/enventlog.log<br />
+[watchdog]<br />
+probing:5                                ; how often to probe service status in seconds<br />
+time:4                                   ; how much time to wait between start attempts in seconds<br />
+retry:5                                  ; how many times to retry starting the service<br />
+service=apache2                          ; service name<br />
+[notification]<br />
+mail_user=test@gmail.com                 ; mail account to send notifications from<br />
+mail_password=P@$$word                   ; mail password<br />
+to=konradclapa@gmail.com                 ; notifications receiver<br />
+subject=Watchdog Alert                   ; notification mail subject<br />
 
 ### 2.7 Set the script to start at machine reboot
 >sudo nano rc.local file 
