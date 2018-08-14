@@ -59,6 +59,16 @@ Remember to keep `exit 0` in the end of the file <br />
 
 ## 3 Test functionality
 ### 3.1 Reboot the server and chech if watchdog is running
-`ps ax | grep opt`
+`ps ax | grep watchdog.py`
+
+### 3.2 Kill the service you monitor e.g apache2 
+`sudo killall -9 apache2`
+
+### 3.3 Check service is running
+
+`service apache2 status`
+
+### 3.4 Check mail notification has been received
+### 3.5 Check log has been updated
 
 
