@@ -46,4 +46,11 @@
 `subject=Watchdog Alert                   ; notification mail subject`<br />
 
 ### 2.7 Set the script to start at machine reboot
->sudo nano rc.local file 
+Edit the rc.local file to contain the bellow line to run the Watchdog at startup.
+Remember to keep `exit 0` in the end of the file
+`>sudo nano /etc/rc.local `<br />
+
+`sudo python /opt/Watchdog-master/watchdog.py` <br />
+ 
+
+`exit 0`
