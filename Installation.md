@@ -24,10 +24,10 @@
 **2.5 Unzip the Watchdog**  <br />
 `sudo unzip master.zip`
 
-**2.5 Browse to watchdog dir**
+**2.5 Browse to watchdog dir**  <br />
 `cd Watchdog-master/`
 
-**2.6 Edit the watchdog config**
+**2.6 Edit the watchdog config**  <br />
 `sudo nano config.ini`
 
 `[daemonization]`<br />
