@@ -65,11 +65,11 @@ Remember to keep `exit 0` in the end of the file <br />
 `sudo killall -9 apache2`
 
 **3.3 Perfomr checks**  <br />
-Check that service is running
+* Check that service is running
 
 `service apache2 status`
 
-Check that mail notification has been received  <br />
-Check that log has been updated  <br />
+* Check that mail notification has been received  <br />
+* Check that log has been updated  <br />
 
 
