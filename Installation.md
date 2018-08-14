@@ -27,8 +27,8 @@ sudo unzip master.zip
 **2.5 Browse to watchdog dir**
 >cd Watchdog-master/
 
-**2.6 Edit the watchdog config **
-sudo nano config.ini
+**2.6 Edit the watchdog config**
+`sudo nano config.ini`
 
 `[daemonization]`<br />
 `run_as_daemon=yes                        ;[yes|no] keep to yes to run as a daemon` <br />
