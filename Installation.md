@@ -1,9 +1,9 @@
 ## 1 Prerequisites:
 
-* -Ubuntu Linux machine
-* -Python 2.7 or higher installed
-* -Service to be monitored is installed
-* -Internet connection available on the machine
+* Ubuntu Linux machine
+* Python 2.7 or higher installed
+* Service to be monitored is installed
+* Internet connection available on the machine
 
 ## 2 Installation
 
