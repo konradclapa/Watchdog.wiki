@@ -64,7 +64,7 @@ Remember to keep `exit 0` in the end of the file <br />
 **3.2 Kill the service you monitor e.g apache2 **
 `sudo killall -9 apache2`
 
-**3.3 Perfomr checks** 
+**3.3 Perfomr checks**  <br />
 Check that service is running
 
 `service apache2 status`
