@@ -24,10 +24,10 @@ sudo apt-get install unzip
 **2.5 Unzip the Watchdog**
 sudo unzip master.zip
 
-**2.5 Browse to watchdog dir **
+**2.5 Browse to watchdog dir**
 >cd Watchdog-master/
 
-### 2.6 Edit the watchdog config 
+**2.6 Edit the watchdog config **
 sudo nano config.ini
 
 `[daemonization]`<br />
