@@ -5,6 +5,10 @@
 * Service to be monitored is installed
 * Internet connection available on the machine
 
+
+***
+
+
 ## 2 Installation
 
 **2.1 Login to your Ubuntu machine via SSH**
