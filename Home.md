@@ -4,6 +4,7 @@ This is a daemonized script that watches indicated services and tries to restart
 
 Features in current release
 * Supports Ubuntu 14.x
+* Uses Python 2.7
 * Allows parametrization 
 * Logs into an indicated file (service failure, service failure to start, service started)
 * Sends mail notification 
